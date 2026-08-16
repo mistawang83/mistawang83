@@ -1,16 +1,17 @@
-## Hi there 👋
+# ⁉ Who Am I ⁉
+Hi, I'm Simon Wang, student at McGill University in software engineering. My expertise is primarily in Java (Spring Boot) and Python for my AI projects, but I dabble in other languages/frameworks/tools as well. Have a look at my projects! 🆒
 
-<!--
-**mistawang83/mistawang83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Currently working on/learning about
+nothing currently 😱
+## Projects
+| Project | What I Learned | Description |
+|----------|----------|----------|
+| [Fashion Store](https://github.com/mistawang83/ecse321-fashion-store) | Java (Spring Boot), React, Tailwind, PostgreSQL, REST | Full-stack fashion storefront app. Developed for ECSE321 at McGill. |
+| [CheECSEManager](https://github.com/mistawang83/CheECSEManager) | Java, UML, JavaFX | Java application that can be used to track cheeses being aged in a facility. Developed for the ECSE223 Course at McGill. |
+| [YouCanFixIt](https://github.com/mistawang83/codejam2025) | Python (Django), React, LLMs | Simple Hackathon project done for CodeJam 2025, organized by McGill Engineering. Using GPT-4o mini, we made an app to assist users in their home repairs using question/image inputs. |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+- Languages: Java, Python, C, JavaScript, Bash, C++, Assembly
+- Frameworks/Libraries: Spring Boot, Django, Dash, React, spaCy NLP, Tailwind
+- DB: MySQL, PostgreSQL
+- Tools/Misc: Docker, Kubernetes, Amazon EKS, GitLab CI/CD, Linux
