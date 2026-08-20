@@ -2,7 +2,7 @@
 Hi, I'm Simon Wang, student at McGill University in software engineering. My expertise is primarily in Java (Spring Boot) and Python for my AI projects, but I dabble in other languages/frameworks/tools as well. Have a look at my projects! 🆒
 
 ## Currently working on/learning about
-nothing currently 😱
+ML and Agentic AI 
 ## Projects
 | Project | What I Learned | Description |
 |----------|----------|----------|
