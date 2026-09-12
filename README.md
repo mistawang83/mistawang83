@@ -2,7 +2,7 @@
 Hi, I'm Simon Wang, student at McGill University in software engineering. My expertise is primarily in Java (Spring Boot) and Python for my AI projects, but I dabble in other languages/frameworks/tools as well. Have a look at my projects! 🆒
 
 ## Currently working on/learning about
-ML and Agentic AI 
+ML and Agentic AI. Currently Working on an [Agentic Personal Google Calendar Manager](https://github.com/mistawang83/agentic-scheduler) (WIP)
 ## Projects
 | Project | What I Learned | Description |
 |----------|----------|----------|
